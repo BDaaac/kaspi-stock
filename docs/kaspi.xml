@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd" date="2026-11-29 16:13">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd" date="2026-11-30 09:07">
     <company>30337612</company>
     <merchantid>30337612</merchantid>
     <offers>
@@ -47,7 +47,7 @@
             <model>DTC C81B875FAB петля с доводчиком накладная, металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="2917" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="2817" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">1868</cityprice>
@@ -327,7 +327,7 @@
             <model>DTC C81B875FAB петля с доводчиком накладная, металл 4 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="1458" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="1408" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">3736</cityprice>
@@ -417,7 +417,7 @@
             <model>DTC C80C678F(4) петля с доводчиком внутренняя, металл 4 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="357" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="358" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">3460</cityprice>
@@ -427,7 +427,7 @@
             <model />
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="583" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="563" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">9340</cityprice>
@@ -447,7 +447,7 @@
             <model>DTC C80C678F петля с доводчиком внутренняя, металл 6 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="238" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="239" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">5190</cityprice>
@@ -567,7 +567,7 @@
             <model>DTC C80C678F(2) петля с доводчиком внутренняя, металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="714" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="717" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">1730</cityprice>
@@ -627,7 +627,7 @@
             <model>DTC C81B875FAB петля с доводчиком накладная, металл 6 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="972" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="939" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">5604</cityprice>
@@ -1097,7 +1097,7 @@
             <model>DTC C81B875FAB петля с доводчиком накладная, металл 8 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="729" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="704" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">7472</cityprice>
