@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd" date="2026-12-03 12:06">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd" date="2026-12-22 09:47">
     <company>30337612</company>
     <merchantid>30337612</merchantid>
     <offers>
@@ -47,7 +47,7 @@
             <model>DTC C81B875FAB петля с доводчиком накладная, металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="2817" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="2316" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">1868</cityprice>
@@ -57,7 +57,7 @@
             <model />
             <brand />
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="414" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="396" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">5423</cityprice>
@@ -67,7 +67,7 @@
             <model />
             <brand />
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="452" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="437" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">5103</cityprice>
@@ -77,7 +77,7 @@
             <model>Толкатель DTC MSB01F01(H03), 1 шт, пластик, сталь, белый</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="18120" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="17699" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">392</cityprice>
@@ -97,7 +97,7 @@
             <model>DTC C81C818FAB(2) петля с доводчиком внутренняя, металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="588" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="589" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">2108</cityprice>
@@ -117,7 +117,7 @@
             <model>DTC C81A815FAB петля с доводчиком накладная, металл 4 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="246" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="240" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">4684</cityprice>
@@ -127,7 +127,7 @@
             <model>DTC Боковина для ящика HL13500X+0HLJS02, 50x50 см, металл, 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="421" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="419" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">4547</cityprice>
@@ -137,7 +137,7 @@
             <model>DTC C81A815FAB петля с доводчиком накладная, металл 8 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="123" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="120" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">9368</cityprice>
@@ -177,7 +177,7 @@
             <model>DTC C81A815FAB петля с доводчиком накладная, металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="492" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="480" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">2342</cityprice>
@@ -197,7 +197,7 @@
             <model>DTC кондуктор для мебельных петель JB37W 1 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="1059" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="1058" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">520</cityprice>
@@ -227,7 +227,7 @@
             <model>Ящик , 40x45 см, металл, 1 шт</model>
             <brand />
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="58" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="57" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">37456</cityprice>
@@ -237,7 +237,7 @@
             <model>DTC C80E675F петля с доводчиком угловая, металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="1058" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="1057" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">1886</cityprice>
@@ -257,7 +257,7 @@
             <model>DTC C80A689F петля с доводчиком , металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="685" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="684" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">5115</cityprice>
@@ -327,7 +327,7 @@
             <model>DTC C81B875FAB петля с доводчиком накладная, металл 4 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="1408" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="1158" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">3736</cityprice>
@@ -387,7 +387,7 @@
             <model>DTC C81A815FAB петля с доводчиком накладная, металл 6 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="164" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="160" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">7026</cityprice>
@@ -397,7 +397,7 @@
             <model>Лоток-вкладыш , металл</model>
             <brand />
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="230" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="213" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">5096</cityprice>
@@ -407,7 +407,7 @@
             <model>DTC C81A815FAB петля с доводчиком накладная, металл 10 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="98" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="96" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">11710</cityprice>
@@ -427,7 +427,7 @@
             <model />
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="563" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="463" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">9340</cityprice>
@@ -467,7 +467,7 @@
             <model>DTC C80E675F(4) петля с доводчиком угловая, металл 4 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="529" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="528" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">3772</cityprice>
@@ -477,7 +477,7 @@
             <model>Система хранения для обуви DTC металл, 80x45x20 см</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="32" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="31" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">49582</cityprice>
@@ -547,7 +547,7 @@
             <model>Лоток-вкладыш , металл</model>
             <brand />
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="456" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="441" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">5369</cityprice>
@@ -557,7 +557,7 @@
             <model>Толкатель DTC MSB01F01(H10), 1 шт, пластик, сталь, серый</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="10027" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="8827" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">392</cityprice>
@@ -627,7 +627,7 @@
             <model>DTC C81B875FAB петля с доводчиком накладная, металл 6 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="939" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="772" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">5604</cityprice>
@@ -637,7 +637,7 @@
             <model>DTC корзина LK450Q13800C01 45x80x25 см, искусственная кожа</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="2" />
+                <availability available="no" storeId="30337612_PP1" preOrder="0" stockCount="0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">85421</cityprice>
@@ -647,7 +647,7 @@
             <model>DTC C81C878FAB(4) петля с доводчиком внутренняя, металл 6 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="67" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="66" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">6150</cityprice>
@@ -677,7 +677,7 @@
             <model>DTC C81C878FAB петля с доводчиком внутренняя, металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="134" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="132" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">2050</cityprice>
@@ -737,7 +737,7 @@
             <model>DTC кондуктор для мебельных петель DT02 1 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="3134" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="3131" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">710</cityprice>
@@ -757,7 +757,7 @@
             <model>DTC Боковина для ящика HL12500X+0HLJS01, 50x50 см, металл, 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="200" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="198" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">3734</cityprice>
@@ -767,7 +767,7 @@
             <model>Кронштейн универсальный скрытый DTC 0DM06(10шт), нержавеющая сталь</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="251" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="250" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">12650</cityprice>
@@ -777,7 +777,7 @@
             <model>Кронштейн универсальный скрытый DTC 0DM06(4шт), нержавеющая сталь</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="627" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="625" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">5060</cityprice>
@@ -787,7 +787,7 @@
             <model>Кронштейн универсальный скрытый DTC 0DM06, нержавеющая сталь</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="2510" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="2502" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">1265</cityprice>
@@ -797,7 +797,7 @@
             <model>DTC SQ2FBM03A (индекс нагрузки 1060-2450) push подъемный механизм , металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="132" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="130" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">10136</cityprice>
@@ -867,7 +867,7 @@
             <model>Кронштейн универсальный видимый DTC 0DM05, металл</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="285" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="269" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">915</cityprice>
@@ -877,7 +877,7 @@
             <model>Кронштейн универсальный видимый DTC 0DM05 (4комплекта), металл</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="71" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="67" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">3660</cityprice>
@@ -887,7 +887,7 @@
             <model>Кронштейн универсальный видимый DTC 0DM05 (6шт комплект), металл</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="47" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="44" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">5490</cityprice>
@@ -897,7 +897,7 @@
             <model>Кронштейн универсальный видимый DTC 0DM05 (10 комплектов), металл</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="28" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="26" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">9150</cityprice>
@@ -907,7 +907,7 @@
             <model>DTC ST07AM02B подъемный механизм , металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="143" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="144" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">32465</cityprice>
@@ -927,7 +927,7 @@
             <model>DTC ST06AM02B подъемный механизм , металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="112" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="106" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">30840</cityprice>
@@ -967,7 +967,7 @@
             <model>DTC ST06AH02A подъемный механизм , металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="56" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="54" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">30915</cityprice>
@@ -997,7 +997,7 @@
             <model>DTC ST04AH02A подъемный механизм , металл 1 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="90" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="88" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">29140</cityprice>
@@ -1027,7 +1027,7 @@
             <model>DTC 4587110HX направляющие , металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="400" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="396" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">2130</cityprice>
@@ -1047,7 +1047,7 @@
             <model>DTC 4587118HX направляющие с доводчиком , металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="762" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="678" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">3340</cityprice>
@@ -1057,7 +1057,7 @@
             <model>DTC 4587120HX направляющие с доводчиком , металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="306" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="207" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">3690</cityprice>
@@ -1067,7 +1067,7 @@
             <model>DTC 4587110GX направляющие шариковые , металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="339" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="329" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">2230</cityprice>
@@ -1077,7 +1077,7 @@
             <model>DTC 4587112GX направляющие шариковые , металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="546" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="537" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">2573</cityprice>
@@ -1087,7 +1087,7 @@
             <model>DTC 4587116GX направляющие шариковые , металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="340" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="330" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">3206</cityprice>
@@ -1097,7 +1097,7 @@
             <model>DTC C81B875FAB петля с доводчиком накладная, металл 8 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="704" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="579" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">7472</cityprice>
@@ -1107,7 +1107,7 @@
             <model>Ящик DTC HQ11450Q400T01 металл</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="59" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="58" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">35950</cityprice>
@@ -1157,7 +1157,7 @@
             <model>DTC D-Motion/500мм GG10C500H1 направляющие с доводчиком скрытого монтажа , металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="277" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="114" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">3873</cityprice>
@@ -1167,7 +1167,7 @@
             <model>DTC D-Motion/250мм GG10C250H1 направляющие с доводчиком скрытого монтажа , металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="2127" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="2107" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">2898</cityprice>
@@ -1177,7 +1177,7 @@
             <model>DTC D-Motion/300мм GG10C300H1 направляющие с доводчиком скрытого монтажа , металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="498" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="497" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">3034</cityprice>
@@ -1187,7 +1187,7 @@
             <model>DTC D-Motion/400мм GG10C400H направляющие с доводчиком скрытого монтажа , металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="168" />
+                <availability available="no" storeId="30337612_PP1" preOrder="0" stockCount="0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">3472</cityprice>
@@ -1197,7 +1197,7 @@
             <model />
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="5776" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="5453" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">3642</cityprice>
@@ -1207,7 +1207,7 @@
             <model>DTC 4587116HX направляющие с доводчиком , металл 2 шт</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="221" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="66" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">2893</cityprice>
@@ -1237,7 +1237,7 @@
             <model>Демпфер DTC MS00AH+MSJS01, 1 шт, пластик, белый</model>
             <brand>dtc</brand>
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="1004" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="997" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">6261</cityprice>
@@ -1287,7 +1287,7 @@
             <model>Пантограф прямоугольная 620680052 графит</model>
             <brand />
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="2143" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="2107" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">20052</cityprice>
@@ -1297,7 +1297,7 @@
             <model>Пантограф прямоугольная 243751650 графит</model>
             <brand />
             <availabilities>
-                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="393" />
+                <availability available="yes" storeId="30337612_PP1" preOrder="0" stockCount="350" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">20052</cityprice>
