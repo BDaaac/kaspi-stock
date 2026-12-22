@@ -59,7 +59,9 @@ def compute(rows):
             offer, code, units = r["offer_id"], r["ms_code"].strip(), int(r["units_per_offer"])
             found = avail.get(code)
             if not found:
-                errors.append(f"код не найден в МойСклад: {code} (Ozon {offer})")
+                # товар в архиве (или удалён) в МС — остаток 0, остальные отправляем (решение владельца 2026-12-22)
+                print(f"ВНИМАНИЕ: код не найден в МойСклад (архив?): {code} — Ozon {offer}: остаток 0")
+                out.append((offer, code, units, 0))
             elif len(found) > 1:
                 errors.append(f"в МойСклад несколько карточек с кодом {code} (Ozon {offer})")
             elif units < 1:

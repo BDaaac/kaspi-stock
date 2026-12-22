@@ -65,7 +65,7 @@ def build(rows):
     ET.register_namespace("xsi", XSI)
     root = ET.parse(BASE).getroot()
     offers = root.findall(f".//{{{NS}}}offer")
-    errors = []
+    errors, removed = [], []
     seen = set()
     for offer in offers:
         sku = offer.get("sku")
@@ -76,7 +76,11 @@ def build(rows):
         code, units = mapping[sku]
         found = avail.get(code)
         if not found:
-            errors.append(f"код не найден в МойСклад: {code} (Kaspi {sku})")
+            # товар в архиве (или удалён) в МС — снимаем предложение с продажи (убираем из прайса), остальные
+            # остатки обновляем как обычно (решение владельца 2026-12-22: раньше один архивный товар
+            # останавливал обновление всего прайса — C80B678F, 03.12–22.12)
+            removed.append(offer)
+            print(f"ВНИМАНИЕ: код не найден в МойСклад (архив?): {code} — Kaspi {sku} снят с продажи")
             continue
         if len(found) > 1:
             errors.append(f"в МойСклад несколько карточек с кодом {code} (Kaspi {sku})")
@@ -93,6 +97,9 @@ def build(rows):
             errors.append(f"есть в mapping.csv, но нет в kaspi_base.xml: {sku}")
     if errors:
         sys.exit("Файл НЕ обновлён:\n  " + "\n  ".join(errors))
+    parent = root.find(f".//{{{NS}}}offers")
+    for offer in removed:
+        parent.remove(offer)
     return root
 
 
