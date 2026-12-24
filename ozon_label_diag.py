@@ -1,23 +1,27 @@
-"""Диагностика одного отправления Ozon (только чтение, без данных покупателя)."""
-import os
+"""Диагностика начислений одного отправления Ozon (только чтение, без данных покупателя)."""
+import os, json
+from datetime import datetime, timedelta, timezone
 import orders_sync as o
-pn = os.environ["PN"]; pre = pn.rsplit("-", 1)[0]
-H = o.ozon_headers()
-def show(p):
-    print("P|", p.get("posting_number"), "|", p.get("status"), "/", p.get("substatus"), "| создан", p.get("in_process_at"), "| отгрузка", p.get("shipment_date"), "| доставлен", p.get("delivering_date"),
-          "|", [(x.get("offer_id"), x.get("quantity"), x.get("price")) for x in p.get("products") or []],
-          "| отмена", {k: v for k, v in (p.get("cancellation") or {}).items() if k in ("cancel_reason", "cancellation_type", "cancelled_after_ship")},
-          "| parent", p.get("parent_posting_number"), "| related", p.get("related_postings"))
-try:
-    show(o.http("POST", o.OZON_API + "/v3/posting/fbs/get", H, {"posting_number": pn, "with": {"related_postings": True}})["result"])
-except Exception as e: print("get:", str(e)[:200])
-buyer = pn.split("-")[0]
-for n in sorted(o._hist_ozon().get(buyer, [])):
-    if n == pn: continue
-    try: show(o.http("POST", o.OZON_API + "/v3/posting/fbs/get", H, {"posting_number": n, "with": {}})["result"])
-    except Exception as e: print("get", n, str(e)[:150])
-for x in o.ozon_returns_all():
-    if (x.get("posting_number") or "").split("-")[0] == buyer or buyer in str(x.get("order_number") or ""):
-        v = x.get("visual") or {}; pr = x.get("product") or {}; lg = x.get("logistic") or {}
-        print("R|", x.get("id"), "|", x.get("posting_number"), "|", x.get("type"), x.get("schema"), "|", (v.get("status") or {}).get("sys_name"), "/", (v.get("status") or {}).get("display_name"), v.get("change_moment"),
-              "|", pr.get("offer_id"), "x", pr.get("quantity"), "|", x.get("return_reason_name"), "| logistic", lg, "| place", (x.get("place") or {}).get("name"), "| target", (x.get("target_place") or {}).get("name"), "| comp", x.get("compensation_status"))
+pn = os.environ["PN"]; H = o.ozon_headers()
+def call(path, body):
+    try: return o.http("POST", o.OZON_API + path, H, body)
+    except Exception as e: print("X|", path, str(e)[:250]); return {}
+def fin(n):
+    r = (call("/v3/posting/fbs/get", {"posting_number": n, "with": {"financial_data": True}}).get("result") or {})
+    print("P|", n, r.get("status"), "|", [(x.get("offer_id"), x.get("quantity"), x.get("price")) for x in r.get("products") or []])
+    for x in (r.get("financial_data") or {}).get("products") or []:
+        print("F|", n, json.dumps({k: x.get(k) for k in ("price", "old_price", "customer_price", "total_discount_value", "total_discount_percent", "actions", "commission_amount", "commission_percent", "payout", "quantity", "currency_code")}, ensure_ascii=False))
+    now = datetime.now(timezone.utc)
+    t = call("/v3/finance/transaction/list", {"filter": {"date": {"from": o.iso(now - timedelta(days=29)), "to": o.iso(now)}, "operation_type": [], "posting_number": n, "transaction_type": "all"}, "page": 1, "page_size": 100})
+    for x in (t.get("result") or {}).get("operations") or []:
+        print("T|", n, x.get("operation_date"), x.get("operation_type_name"), "| accruals", x.get("accruals_for_sale"), "| комиссия", x.get("sale_commission"), "| итог", x.get("amount"), "|", [(i.get("name"), i.get("sku")) for i in x.get("items") or []], [(s.get("name"), s.get("price")) for s in x.get("services") or []])
+fin(pn)
+now = datetime.now(timezone.utc); cur = ""; seen = []
+for _ in range(30):
+    d = call("/v4/posting/fbs/list", {"sort_dir": "desc", "cursor": cur, "limit": 100, "filter": {"since": o.iso(now - timedelta(days=28)), "to": o.iso(now)}, "with": {}})
+    res = d.get("result") if isinstance(d.get("result"), dict) else d
+    for p in res.get("postings") or []:
+        if p["posting_number"] != pn and p.get("status") == "delivered" and any(str(x.get("offer_id")).startswith("0DM06") for x in p.get("products") or []): seen.append(p["posting_number"])
+    if not res.get("has_next"): break
+    cur = res.get("cursor") or ""
+for n in seen[:5]: fin(n)
