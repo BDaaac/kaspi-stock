@@ -1,25 +1,23 @@
-"""Диагностика этикетки Ozon по новой схеме: v3 create -> v2 get."""
-import json, os, time, urllib.request, urllib.error
-from orders_sync import OZON_API, ozon_headers
-h = ozon_headers()
-def post(path, body):
-    req = urllib.request.Request(OZON_API + path, data=json.dumps(body).encode(), headers=h, method="POST")
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            b = r.read(); print(path, r.status, b[:600].decode("utf-8", "replace")); return json.loads(b)
-    except urllib.error.HTTPError as e:
-        print(path, e.code, e.read()[:600].decode("utf-8", "replace")); return {}
-import datetime
-now = datetime.datetime.utcnow()
-lst = post("/v3/posting/fbs/list", {"dir": "DESC", "limit": 50, "offset": 0, "filter": {"since": (now - datetime.timedelta(days=20)).strftime("%Y-%m-%dT%H:%M:%SZ"), "to": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "status": "awaiting_deliver"}})
-pns = [x["posting_number"] for x in (lst.get("result") or {}).get("postings") or []]
-print("awaiting_deliver:", pns)
-pn = os.environ.get("PN") or (pns[0] if pns else "")
-d = post("/v3/posting/fbs/package-label/create", {"posting_numbers": [pn]})
-r = d.get("result") or d
-tasks = r.get("tasks") or ([r] if r.get("task_id") else [])
-for t in tasks:
-    for _ in range(6):
-        time.sleep(5)
-        g = post("/v2/posting/fbs/package-label/get", {"task_id": t.get("task_id")})
-        if ((g.get("result") or g).get("file_url")): break
+"""Диагностика одного отправления Ozon (только чтение, без данных покупателя)."""
+import os
+import orders_sync as o
+pn = os.environ["PN"]; pre = pn.rsplit("-", 1)[0]
+H = o.ozon_headers()
+def show(p):
+    print("P|", p.get("posting_number"), "|", p.get("status"), "/", p.get("substatus"), "| создан", p.get("in_process_at"), "| отгрузка", p.get("shipment_date"), "| доставлен", p.get("delivering_date"),
+          "|", [(x.get("offer_id"), x.get("quantity"), x.get("price")) for x in p.get("products") or []],
+          "| отмена", {k: v for k, v in (p.get("cancellation") or {}).items() if k in ("cancel_reason", "cancellation_type", "cancelled_after_ship")},
+          "| parent", p.get("parent_posting_number"), "| related", p.get("related_postings"))
+try:
+    show(o.http("POST", o.OZON_API + "/v3/posting/fbs/get", H, {"posting_number": pn, "with": {"related_postings": True}})["result"])
+except Exception as e: print("get:", str(e)[:200])
+buyer = pn.split("-")[0]
+for n in sorted(o._hist_ozon().get(buyer, [])):
+    if n == pn: continue
+    try: show(o.http("POST", o.OZON_API + "/v3/posting/fbs/get", H, {"posting_number": n, "with": {}})["result"])
+    except Exception as e: print("get", n, str(e)[:150])
+for x in o.ozon_returns_all():
+    if (x.get("posting_number") or "").split("-")[0] == buyer or buyer in str(x.get("order_number") or ""):
+        v = x.get("visual") or {}; pr = x.get("product") or {}; lg = x.get("logistic") or {}
+        print("R|", x.get("id"), "|", x.get("posting_number"), "|", x.get("type"), x.get("schema"), "|", (v.get("status") or {}).get("sys_name"), "/", (v.get("status") or {}).get("display_name"), v.get("change_moment"),
+              "|", pr.get("offer_id"), "x", pr.get("quantity"), "|", x.get("return_reason_name"), "| logistic", lg, "| place", (x.get("place") or {}).get("name"), "| target", (x.get("target_place") or {}).get("name"), "| comp", x.get("compensation_status"))
