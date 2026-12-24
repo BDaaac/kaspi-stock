@@ -1,20 +1,23 @@
-"""Разово: пересобрать позиции заказа МС (без отгрузки) по таблице соответствия Ozon, с комплектующими.
-EXT — внешний код заказа; ITEMS — offer_id:кол-во:цена;... (цена площадки за 1 шт оффера)."""
-import os
+"""Разово: фактическая цена Ozon в одной отгрузке и её заказе (подтверждено Ермеком 24.12.2026)."""
 import orders_sync as s
-
-ext = os.environ["EXT"]
-items = [dict(zip(("sku", "qty", "price"), x.split(":"))) for x in os.environ["ITEMS"].split(";") if x]
-o = s.ms_existing(ext)
-full = s.http("GET", o["meta"]["href"], s.ms_headers())
-if full.get("demands"):
-    raise SystemExit(f"{ext}: по заказу уже есть отгрузка — позиции не трогаю")
-products = s.ms_products()
-pos, problems = s.build_positions(items, s.load_map("ozon_mapping.csv", "offer_id"), products, True)
-if problems:
-    raise SystemExit("; ".join(problems))
-old = s.http("GET", o["meta"]["href"] + "/positions?limit=1000", s.ms_headers()).get("rows") or []
-for r in old:
-    s.http("DELETE", r["meta"]["href"], s.ms_headers())
-s.http("POST", o["meta"]["href"] + "/positions", s.ms_headers(), pos)
-print(ext, "позиции:", [(p["assortment"]["meta"]["href"].rsplit("/", 1)[-1], p["quantity"], p["price"]) for p in pos])
+EXT, NUM = "ozon-57162610-0631-12", "57162610-0631-12"
+OLD, NEW, QTY = 126650, 85143, 4
+H = s.ms_headers()
+o = s.http("GET", s.ms_existing(EXT)["meta"]["href"], H)
+dms = o.get("demands") or []
+assert len(dms) == 1, "отгрузок не одна"
+d = s.http("GET", dms[0]["meta"]["href"], H)
+assert o["name"] == "01853" and d["name"] == "01053", (o["name"], d["name"])
+todo = []
+for doc in (d, o):
+    assert NUM in (doc.get("description") or "")
+    pos = s.http("GET", doc["meta"]["href"] + "/positions?limit=100", H)["rows"]
+    assert len(pos) == 1 and pos[0]["quantity"] == QTY and pos[0]["price"] == OLD and not pos[0].get("discount"), pos
+    todo.append((doc, pos[0]))
+notes = {d["id"]: "\n\nСтоимость продавца - 5066\nСкидка - 1660,28\nЦены приведены к Ozon — сделано ИИ (Claude), 24.12.2026",
+         o["id"]: "\nЦены приведены к Ozon (отгрузка № 01053) — сделано ИИ (Claude), 24.12.2026"}
+for doc, p in todo:
+    s.http("PUT", p["meta"]["href"], H, {"price": NEW})
+    s.http("PUT", doc["meta"]["href"], H, {"description": doc["description"] + notes[doc["id"]]})
+    a = s.http("GET", doc["meta"]["href"], H)
+    print("DONE|", doc["name"], doc["sum"] / 100, "->", a["sum"] / 100, "| оплачено", a.get("payedSum", 0) / 100)
